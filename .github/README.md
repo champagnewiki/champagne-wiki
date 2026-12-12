@@ -45,6 +45,16 @@ If the resource still fails to load after changing your geographic region, pleas
 
 <br>
 
+## 📈 Star History
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://champagne.pages.dev/aaoo/star-history.svg?theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://champagne.pages.dev/aaoo/star-history.svg" />
+  <img alt="Champagne Wiki Star History" src="https://champagne.pages.dev/aaoo/star-history.svg" width="100%" />
+</picture>
+
+<br>
+
 <div align="center">
   <sub>Established in 2022 · Open sourced in August 2026</sub><br>
   <sub>Architected and maintained by <strong>champagne.sunshine</strong></sub>
