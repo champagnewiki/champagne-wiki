@@ -32,25 +32,23 @@ import FeedbackCollapsible from "@/components/FeedbackCollapsible";
 These are the shelves themselves, vast open collections where nearly any book you're looking for eventually turns up. Anna's Archive has become the closest thing to a central card catalog for the internet, pulling from Z Library, Library Genesis, and dozens of smaller collections into one search.
 
 <ShelfDeck columns={2}>
-  <BookCard title="Anna's Archive" href="https://annas-archive.gl/" icon={<Library />} tag="Start Here" tagStyle="amber">
-    The largest search index of shadow libraries in existence, pulling from Z Library, Library Genesis, and more into one search bar.
-  </BookCard>
-  <BookCard title="Z Library" href="https://z-lib.gd/" icon={<Library />} tag="Apps + Extension" tagStyle="indigo">
+  <BookCard title="Z Library" href="https://z-lib.gd/" icon={<Library />} tag="Start Here" tagStyle="amber">
     A massive, well organized catalog with desktop apps, mobile apps, and a browser extension for quick lookups.
   </BookCard>
   <BookCard title="Library Genesis" href="https://libgen.li/" icon={<Library />} tag="No Sign Up" tagStyle="emerald">
     One of the oldest and most reliable book repositories, with mirrors that rotate as domains come and go.
   </BookCard>
-  <BookCard title="Bookracy" href="https://bookracy.com/" icon={<Library />} tag="Discord" tagStyle="violet">
-    Books, comics, and manga in one clean interface, with a browser download button and an active community.
+  <BookCard title="Open Slum" href="https://open-slum.org/" icon={<Library />} tag="Mirror List" tagStyle="indigo">
+    A status dashboard that tracks the real-time availability and bot-protection status of major shadow libraries like Library Genesis, Z-Library, and Sci-Hub.
+  </BookCard>
+  <BookCard title="Mobilism" href="https://forum.mobilism.org/viewforum.php?f=106" icon={<Library />} tag="Forum" tagStyle="violet">
+    A community-driven forum for discovering, downloading, and requesting eBooks and more across fiction and non-fiction categories.
   </BookCard>
 </ShelfDeck>
 
 Beyond the big three, a whole second tier of forums, mirrors, and quiet corners fill in whatever gaps the main libraries leave behind.
 
 <PillDeck>
-  <LitPill title="Open Slum" href="https://open-slum.org/" type="site" info="Uptime | Mirrors" />
-  <LitPill title="Mobilism" href="https://forum.mobilism.org/viewforum.php?f=106" type="forum" info="Forum" />
   <LitPill title="MyAnonaMouse" href="https://www.myanonamouse.net/" type="forum" info="Invite Only" />
   <LitPill title="WeLib" href="https://welib.org/" type="site" info="Anna's Archive Mirror" />
   <LitPill title="BookSee" href="https://en.booksee.org/" type="site" />
